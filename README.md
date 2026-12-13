@@ -1,5 +1,7 @@
 # WARDOGS — Mortar Calculator
 
+[![release](https://img.shields.io/github/v/release/g3org3yo/wardogs-mortar-calc?label=download)](https://github.com/g3org3yo/wardogs-mortar-calc/releases/latest)
+
 Unofficial tool for the **WARDOGS mortar**: enter the X/Y coordinates you read off the game map and get the
 **distance in metres** and the **bearing**, using the exact terms the game shows you.
 
